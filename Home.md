@@ -36,7 +36,7 @@ dependencies {
 
 Add the above line to your project's `build.gradle` file and `settings.gradle` file to include FingerprintScannerLib in your Android project.
 
-#authToken will be provided by our support.
+# authToken will be provided by our support.
 
 ### Usage Guide
 This section walks you through the basic setup and usage of the fingerprint authentication feature. Detailed steps include initializing the library, setting up callbacks, and customizing the authentication flow.
