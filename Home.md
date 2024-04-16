@@ -26,10 +26,10 @@ dependencies {
 }
 ```
 
-```settings.gradle
- maven {
-       url 'https://jitpack.io'
-       credentials { username authToken }
+```bash
+maven {
+      url 'https://jitpack.io'
+      credentials { username authToken }
 }
 
 ```
