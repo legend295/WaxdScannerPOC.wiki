@@ -19,12 +19,15 @@ FingerprintScannerLib is a powerful, lightweight library developed to help Andro
 ### Getting Started
 Before diving into the integration process, ensure your development environment is set up correctly. You'll need Android Studio and a minimum SDK version supported by the library.
 
-### Installation
+### How to integrate into your project
+1. Add the below lines to your project's `build.gradle` file and `settings.gradle` file to include FingerprintScannerLib in your Android project:
+
 ```bash
 dependencies {
       implementation 'com.github.legend295.FingerprintScannerSDK:scanner:main-SNAPSHOT'
 }
 ```
+and:
 
 ```bash
 maven {
@@ -34,9 +37,26 @@ maven {
 
 ```
 
-Add the above line to your project's `build.gradle` file and `settings.gradle` file to include FingerprintScannerLib in your Android project.
+**The `authToken` will be provided by our support.** 
 
-**authToken will be provided by our support.** 
+2. Add the below line on any view's click on your activity:
+
+```
+scanningLauncher.launch(Intent(this, ScannerActivity()::class.java))
+```
+
+and register launcher in same activity for result like below:
+
+```
+ private val scanningLauncher =
+        registerForActivityResult(ActivityResultContracts.StartActivityForResult()) {
+            if (it.resultCode == RESULT_OK) {
+                val list: ArrayList<File>? = it.data?.serializable(ScannerConstants.DATA)
+            }
+        }
+```
+
+list variable has the files data.
 
 ### Usage Guide
 This section walks you through the basic setup and usage of the fingerprint authentication feature. Detailed steps include initializing the library, setting up callbacks, and customizing the authentication flow.
