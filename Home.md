@@ -39,13 +39,13 @@ maven {
 
 **The `authToken` will be provided by our support.** 
 
-2. Add the below line on any view's click on your activity:
+2. StartActivityForResult on any View's click in your Activity/Fragment:
 
 ```
 scanningLauncher.launch(Intent(this, ScannerActivity()::class.java))
 ```
 
-and register launcher in same activity for result like below:
+and register launcher in same Activity/Fragment for result like below:
 
 ```
  private val scanningLauncher =
@@ -57,6 +57,8 @@ and register launcher in same activity for result like below:
 ```
 
 list variable has the files data.
+
+3. That's it. Run the project and see the results.
 
 ### Usage Guide
 This section walks you through the basic setup and usage of the fingerprint authentication feature. Detailed steps include initializing the library, setting up callbacks, and customizing the authentication flow.
