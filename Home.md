@@ -24,7 +24,7 @@ Before diving into the integration process, ensure your development environment 
 
 ```bash
 dependencies {
-      implementation 'com.github.legend295.FingerprintScannerSDK:scanner:main-SNAPSHOT'
+      implementation 'com.github.legend295.FingerprintScannerSDK:scanner:1.0.7'
 }
 ```
 and:
@@ -57,8 +57,12 @@ and register launcher in same Activity/Fragment for result like below:
 ```
 
 list variable has the files data.
-
-3. That's it. Run the project and see the results.
+3. After successful build and adding above peace of codes please confirm these imports
+```
+import com.scanner.activity.ScannerActivity
+import com.scanner.utils.constants.ScannerConstants
+```
+4. That's it. Run the project and see the results.
 
 ### Usage Guide
 This section walks you through the basic setup and usage of the fingerprint authentication feature. Detailed steps include initializing the library, setting up callbacks, and customizing the authentication flow.
