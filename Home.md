@@ -56,7 +56,8 @@ and register launcher in same Activity/Fragment for result like below:
         }
 ```
 
-list variable has the files data.
+list variable has the scanned files data.
+
 3. After successful build and adding above peace of codes please confirm these imports
 ```
 import com.scanner.activity.ScannerActivity
