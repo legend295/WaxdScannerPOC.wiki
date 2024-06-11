@@ -76,13 +76,42 @@ Step 2: Register your app with Firebase
 
 * Go to the [Firebase console](https://console.firebase.google.com/?_gl=1*17ml1o9*_ga*Mjc0OTYyMzM3LjE2NzQ2MjQ4ODA.*_ga_CW55HF8NVT*MTcxODEwNjM4NC4xMzcuMS4xNzE4MTA3NDAxLjYwLjAuMA..)
 
-* In the center of the project overview page, click the Android icon (![](https://github.com/legend295/WaxdScannerPOC/blob/main/android.png|alt=octocat)) or Add app to launch the setup workflow.
+* In the center of the project overview page, click the Android icon or Add app to launch the setup workflow.
 Enter your app's package name in the Android package name field.
 
 * Make sure to enter the package name that your app is actually using. The package name value is case-sensitive, and it cannot be changed for this Firebase Android app after it's registered with your Firebase project.
 (Optional) Enter other app information: App nickname and Debug signing certificate SHA-1.
 
 * Click Register app.
+
+Step 3: Add a Firebase configuration file
+1. Download and then add the Firebase Android configuration file (google-services.json) to your app:
+* Click Download google-services.json to obtain your Firebase Android config file.
+* Move your config file into the module (app-level) root directory of your app.
+
+2. To make the values in your google-services.json config file accessible to Firebase SDKs, you need the [Google services Gradle plugin](https://developers.google.com/android/guides/google-services-plugin) (google-services).
+* In your root-level (project-level) Gradle file (<project>/build.gradle.kts or <project>/build.gradle), add the Google services plugin as a dependency:
+```
+plugins {
+  id 'com.android.application' version '7.3.0' apply false
+  // ...
+
+  // Add the dependency for the Google services Gradle plugin
+  id 'com.google.gms.google-services' version '4.4.2' apply false
+}
+```
+* In your module (app-level) Gradle file (usually <project>/<app-module>/build.gradle.kts or <project>/<app-module>/build.gradle), add the Google services plugin:
+```
+plugins {
+  id 'com.android.application'
+
+  // Add the Google services Gradle plugin
+  id 'com.google.gms.google-services'
+  // ...
+}
+```
+
+Step 4: Add Firebase SDKs to your app
 
 ### Usage Guide
 This section walks you through the basic setup and usage of the fingerprint authentication feature. Detailed steps include initializing the library, setting up callbacks, and customizing the authentication flow.
