@@ -5,13 +5,14 @@ Welcome to the official wiki for WaxdScannerPOC, your go-to resource for integra
 ### Table of Contents
 1. [Introduction](#introduction)
 2. [Getting Started](#getting-started)
-3. [Installation](#installation)
-4. [Usage Guide](#usage-guide)
-5. [API Reference](#api-reference)
-6. [Examples](#examples)
-7. [Contributing](#contributing)
-8. [FAQ](#faq)
-9. [Support](#support)
+3. [Firebase Setup Guide](#firebase-setup-guide)
+4. [Installation](#installation)
+5. [Usage Guide](#usage-guide)
+6. [API Reference](#api-reference)
+7. [Examples](#examples)
+8. [Contributing](#contributing)
+9. [FAQ](#faq)
+10. [Support](#support)
 
 ### Introduction
 FingerprintScannerLib is a powerful, lightweight library developed to help Android developers integrate fingerprint authentication into their applications efficiently and securely. Our library simplifies the process, making it accessible for developers of all skill levels.
@@ -64,6 +65,9 @@ import com.scanner.activity.ScannerActivity
 import com.scanner.utils.constants.ScannerConstants
 ```
 4. That's it. Run the project and see the results.
+
+### Firebase Setup Guide
+## 1. Add Firebase to your Android project
 
 ### Usage Guide
 This section walks you through the basic setup and usage of the fingerprint authentication feature. Detailed steps include initializing the library, setting up callbacks, and customizing the authentication flow.
