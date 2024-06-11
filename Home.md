@@ -76,7 +76,7 @@ Step 2: Register your app with Firebase
 
 * Go to the [Firebase console](https://console.firebase.google.com/?_gl=1*17ml1o9*_ga*Mjc0OTYyMzM3LjE2NzQ2MjQ4ODA.*_ga_CW55HF8NVT*MTcxODEwNjM4NC4xMzcuMS4xNzE4MTA3NDAxLjYwLjAuMA..)
 
-* In the center of the project overview page, click the Android icon (![](https://github.com/legend295/WaxdScannerPOC/blob/main/android.png)) or Add app to launch the setup workflow.
+* In the center of the project overview page, click the Android icon (![](https://github.com/legend295/WaxdScannerPOC/blob/main/android.png|alt=octocat)) or Add app to launch the setup workflow.
 Enter your app's package name in the Android package name field.
 
 * Make sure to enter the package name that your app is actually using. The package name value is case-sensitive, and it cannot be changed for this Firebase Android app after it's registered with your Firebase project.
