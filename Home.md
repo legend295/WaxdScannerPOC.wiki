@@ -68,6 +68,9 @@ import com.scanner.utils.constants.ScannerConstants
 
 ### Firebase Setup Guide
 #### 1. Add Firebase to your Android project
+Step 1: Create a Firebase project
+
+Before you can add Firebase to your Android app, you need to create a Firebase project to connect to your Android app. [Click here ](https://console.firebase.google.com)
 
 ### Usage Guide
 This section walks you through the basic setup and usage of the fingerprint authentication feature. Detailed steps include initializing the library, setting up callbacks, and customizing the authentication flow.
