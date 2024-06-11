@@ -100,7 +100,7 @@ plugins {
   id 'com.google.gms.google-services' version '4.4.2' apply false
 }
 ```
-* In your module (app-level) Gradle file (usually <project>/<app-module>/build.gradle.kts or <project>/<app-module>/build.gradle), add the Google services plugin:
+* In your module (app-level) Gradle file (usually <project>/app-module/build.gradle.kts or <project>/app-module/build.gradle), add the Google services plugin:
 ```
 plugins {
   id 'com.android.application'
