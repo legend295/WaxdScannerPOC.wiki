@@ -90,7 +90,7 @@ Step 3: Add a Firebase configuration file
 * Move your config file into the module (app-level) root directory of your app.
 
 2. To make the values in your google-services.json config file accessible to Firebase SDKs, you need the [Google services Gradle plugin](https://developers.google.com/android/guides/google-services-plugin) (google-services).
-* In your root-level (project-level) Gradle file (<project>/build.gradle.kts or <project>/build.gradle), add the Google services plugin as a dependency:
+* In your root-level (project-level) Gradle file (project/build.gradle.kts or project/build.gradle), add the Google services plugin as a dependency:
 ```
 plugins {
   id 'com.android.application' version '7.3.0' apply false
@@ -100,7 +100,7 @@ plugins {
   id 'com.google.gms.google-services' version '4.4.2' apply false
 }
 ```
-* In your module (app-level) Gradle file (usually <project>/app-module/build.gradle.kts or <project>/app-module/build.gradle), add the Google services plugin:
+* In your module (app-level) Gradle file (usually project/app-module/build.gradle.kts or project/app-module/build.gradle), add the Google services plugin:
 ```
 plugins {
   id 'com.android.application'
@@ -112,6 +112,27 @@ plugins {
 ```
 
 Step 4: Add Firebase SDKs to your app
+* In your module (app-level) Gradle file (usually <project>/<app-module>/build.gradle.kts or <project>/<app-module>/build.gradle), add the dependencies for the [Firebase products](https://firebase.google.com/docs/android/setup#available-libraries) that you want to use in your app. We recommend using the [Firebase Android BoM](https://firebase.google.com/docs/android/learn-more#bom) to control library versioning.
+
+```
+dependencies {
+  // ...
+
+  // Import the Firebase BoM
+  implementation(platform("com.google.firebase:firebase-bom:33.1.0"))
+
+  // When using the BoM, you don't specify versions in Firebase library dependencies
+
+  // TODO: Add the dependencies for any other Firebase products you want to use
+  // See https://firebase.google.com/docs/android/setup#available-libraries
+  // For example, add the dependencies for Firebase Authentication and Cloud Firestore
+  implementation("com.google.firebase:firebase-auth")
+  implementation("com.google.firebase:firebase-firestore")
+}
+```
+By using the [Firebase Android BoM](https://firebase.google.com/docs/android/learn-more#bom), your app will always use compatible versions of Firebase Android libraries.
+
+* After adding the dependencies for the products you want to use, sync your Android project with Gradle files.
 
 ### Usage Guide
 This section walks you through the basic setup and usage of the fingerprint authentication feature. Detailed steps include initializing the library, setting up callbacks, and customizing the authentication flow.
