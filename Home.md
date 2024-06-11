@@ -112,7 +112,7 @@ plugins {
 ```
 
 Step 4: Add Firebase SDKs to your app
-* In your module (app-level) Gradle file (usually <project>/<app-module>/build.gradle.kts or <project>/<app-module>/build.gradle), add the dependencies for the [Firebase products](https://firebase.google.com/docs/android/setup#available-libraries) that you want to use in your app. We recommend using the [Firebase Android BoM](https://firebase.google.com/docs/android/learn-more#bom) to control library versioning.
+* In your module (app-level) Gradle file (usually project/app-module/build.gradle.kts or project/app-module/build.gradle), add the dependencies for the [Firebase products](https://firebase.google.com/docs/android/setup#available-libraries) that you want to use in your app. We recommend using the [Firebase Android BoM](https://firebase.google.com/docs/android/learn-more#bom) to control library versioning.
 
 ```
 dependencies {
