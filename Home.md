@@ -72,9 +72,17 @@ Step 1: Create a Firebase project
 > Before you can add Firebase to your Android app, you need to create a Firebase project to connect to your Android app. 
 
 Step 2: Register your app with Firebase
+> To use Firebase in your Android app, you need to register your app with your Firebase project. Registering your app is often called "adding" your app to your project.
 
-To use Firebase in your Android app, you need to register your app with your Firebase project. Registering your app is often called "adding" your app to your project.
 * Go to the [Firebase console](https://console.firebase.google.com/?_gl=1*17ml1o9*_ga*Mjc0OTYyMzM3LjE2NzQ2MjQ4ODA.*_ga_CW55HF8NVT*MTcxODEwNjM4NC4xMzcuMS4xNzE4MTA3NDAxLjYwLjAuMA..)
+
+* In the center of the project overview page, click the Android icon (plat_android) or Add app to launch the setup workflow.
+Enter your app's package name in the Android package name field.
+
+* Make sure to enter the package name that your app is actually using. The package name value is case-sensitive, and it cannot be changed for this Firebase Android app after it's registered with your Firebase project.
+(Optional) Enter other app information: App nickname and Debug signing certificate SHA-1.
+
+* Click Register app.
 
 ### Usage Guide
 This section walks you through the basic setup and usage of the fingerprint authentication feature. Detailed steps include initializing the library, setting up callbacks, and customizing the authentication flow.
