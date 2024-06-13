@@ -37,10 +37,11 @@ maven {
 
 ```
 
-2. StartActivityForResult on any View's click in your Activity/Fragment:
+2. Start Fingerprint scanning process by using below piece of code. Add code on any View's click in your Activity/Fragment:
 
 ```
-scanningLauncher.launch(Intent(this, ScannerActivity()::class.java))
+FingerprintScanner.Builder(this).setBvnNumber('User's Bvn Number').setPhoneNumber('User's phone number')
+                    .setScanningType('Scanning Type').start(this, scanningLauncher)
 ```
 
 and register launcher in same Activity/Fragment for result like below:
