@@ -44,6 +44,8 @@ FingerprintScanner.Builder(this).setBvnNumber('User's Bvn Number').setPhoneNumbe
                     .setScanningType('Scanning Type').start(this, scanningLauncher)
 ```
 
+For registration Scanning type will be - ScanningType.REGISTRATION and For verification Scanning type will be - ScanningType.VERIFICATION
+
 and register launcher in same Activity/Fragment for result like below:
 
 ```
@@ -51,6 +53,9 @@ and register launcher in same Activity/Fragment for result like below:
         registerForActivityResult(ActivityResultContracts.StartActivityForResult()) {
             if (it.resultCode == RESULT_OK) {
                 val list: ArrayList<File>? = it.data?.serializable(ScannerConstants.DATA)
+                val isVerified: Boolean? =
+                    it.data?.getBooleanExtra(ScannerConstants.VERIFICATION_RESULT, false)
+               // isVerified will contain the result for fingerprint verification, this will be returned when Scanning type is VERIFICATION
             }
         }
 ```
