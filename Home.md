@@ -44,7 +44,9 @@ FingerprintScanner.Builder(this).setBvnNumber('User's Bvn Number').setPhoneNumbe
                     .setScanningType('Scanning Type').start(this, scanningLauncher)
 ```
 
-For registration Scanning type will be - ScanningType.REGISTRATION and For verification Scanning type will be - ScanningType.VERIFICATION
+For User registration Scanning type will be - ScanningType.REGISTRATION 
+
+For Fingerprint verification Scanning type will be - ScanningType.VERIFICATION
 
 and register launcher in same Activity/Fragment for result like below:
 
