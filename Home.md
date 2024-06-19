@@ -1,4 +1,4 @@
-# Welcome to the WaxdScannerPOC wiki!
+# WaxdScannerPOC: Fingerprint Scanning Integration Guide
 
 Welcome to the official wiki for WaxdScannerPOC, your go-to resource for integrating fingerprint scanning capabilities into your Android applications. This repository is designed to provide you with all the necessary resources, guides, and code snippets to implement biometric authentication, enhancing your app's security and user experience.
 
