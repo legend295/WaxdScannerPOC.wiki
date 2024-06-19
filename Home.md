@@ -20,15 +20,19 @@ FingerprintScannerSDK is a powerful and lightweight tool designed for integratin
 ### Getting Started
 Before diving into the integration process, ensure your development environment is set up correctly. You'll need Android Studio and a minimum SDK version supported by the library.
 
-### How to integrate into your project
-1. Add the below lines to your project's `build.gradle` file and `settings.gradle` file to include FingerprintScannerSDK in your Android project:
+### How to Integrate FingerprintScannerSDK into Your Project
+#### 1. Add Dependencies:
+
+Update your project's build.gradle and settings.gradle files to include the FingerprintScannerSDK.
+
+In your build.gradle file, add:
 
 ```bash
 dependencies {
       implementation 'com.github.legend295.FingerprintScannerSDK:scanner:1.0.7'
 }
 ```
-and:
+In your settings.gradle file, add:
 
 ```bash
 maven {
@@ -37,18 +41,24 @@ maven {
 
 ```
 
-2. Start Fingerprint scanning process by using below piece of code. Add code on any View's click in your Activity/Fragment:
+#### 2. Start the Fingerprint Scanning Process
+
+To start the fingerprint scanning process, use the following code snippet. Add this code to any view's click event in your Activity or Fragment:
+
 
 ```
 FingerprintScanner.Builder(this).setBvnNumber('User's Bvn Number').setPhoneNumber('User's phone number')
                     .setScanningType('Scanning Type').start(this, scanningLauncher)
 ```
 
-For User registration Scanning type will be - ScanningType.REGISTRATION 
+* For user registration, set ```ScanningType.REGISTRATION```
 
-For Fingerprint verification Scanning type will be - ScanningType.VERIFICATION
+* For fingerprint verification, set ```ScanningType.VERIFICATION```
 
-and register launcher in same Activity/Fragment for result like below:
+
+#### 3. Register the Launcher for Results
+
+In the same Activity or Fragment, register the launcher to handle the scanning results:
 
 ```
  private val scanningLauncher =
@@ -62,14 +72,20 @@ and register launcher in same Activity/Fragment for result like below:
         }
 ```
 
-list variable has the scanned files data.
+* The ```list``` variable will contain the scanned files data.
 
-3. After successful build and adding above peace of codes please confirm these imports
+#### 4. Confirm Imports
+
+Ensure you have the following imports in your code:
+
 ```
 import com.scanner.activity.ScannerActivity
 import com.scanner.utils.constants.ScannerConstants
 ```
-4. That's it. Run the project and see the results.
+
+#### 5. Build and Run Your Project
+
+After successfully building your project and adding the above code snippets, run your project to see the results.
 
 ### Firebase Setup Guide
 #### 1. Add Firebase to your Android project
