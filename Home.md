@@ -13,7 +13,7 @@ WaxdScannerPOC is a comprehensive sample project that demonstrates how to integr
 4. [Installation](#installation)
 5. [Usage Guide](#usage-guide)
 6. [API Reference](#api-reference)
-7. [Examples](#examples)
+7. [Snapshots](#snapshots)
 8. [Contributing](#contributing)
 9. [FAQ](#faq)
 10. [Support](#support)
@@ -173,8 +173,13 @@ This section walks you through the basic setup and usage of the fingerprint auth
 ### API Reference
 Detailed documentation of all the classes, methods, and interfaces available in FingerprintScannerSDK. This section is essential for understanding how to effectively use the library.
 
-### Examples
-Find practical examples demonstrating the implementation of FingerprintScannerSDK in various scenarios. Code snippets provided here can be used as a reference or starting point for your projects.
+### Snapshots
+Find the snapshots showing the demonstration how the scanner works along with fingerprints. 
+
+![GitWiki](https://github.com/legend295/WaxdScannerPOC/assets/39184558/64ca29cc-0030-4494-81a4-294ee0065563)
+![GitWiki1](https://github.com/legend295/WaxdScannerPOC/assets/39184558/f80e2d95-7363-4197-8ec7-dfa3ef4f7f84)
+![GitWiki2](https://github.com/legend295/WaxdScannerPOC/assets/39184558/45377c3a-eda5-440b-a88d-6b2fd4904d71)
+
 
 ### Contributing
 Contributions are what make the open-source community such a powerful place to learn, inspire, and create. Any contributions to improve AuthFingerLib are greatly appreciated. This section details how to contribute.
