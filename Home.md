@@ -88,29 +88,37 @@ import com.scanner.utils.constants.ScannerConstants
 After successfully building your project and adding the above code snippets, run your project to see the results.
 
 ### Firebase Setup Guide
+
+Firebase integration helps to save the user and fingerprints over the cloud for offline and online sync. It includes, saving all the user attributes, fingerprints and transactions.
+
 #### 1. Add Firebase to your Android project
 Step 1: Create a Firebase project
-> Before you can add Firebase to your Android app, you need to create a Firebase project to connect to your Android app. 
+> Before integrating Firebase into your Android app, you need to create a Firebase project.
 
 Step 2: Register your app with Firebase
-> To use Firebase in your Android app, you need to register your app with your Firebase project. Registering your app is often called "adding" your app to your project.
+> To use Firebase in your Android app, you must register your app with your Firebase project. This process is also known as "adding" your app to the project.
 
 * Go to the [Firebase console](https://console.firebase.google.com/?_gl=1*17ml1o9*_ga*Mjc0OTYyMzM3LjE2NzQ2MjQ4ODA.*_ga_CW55HF8NVT*MTcxODEwNjM4NC4xMzcuMS4xNzE4MTA3NDAxLjYwLjAuMA..)
 
 * In the center of the project overview page, click the Android icon or Add app to launch the setup workflow.
 Enter your app's package name in the Android package name field.
 
-* Make sure to enter the package name that your app is actually using. The package name value is case-sensitive, and it cannot be changed for this Firebase Android app after it's registered with your Firebase project.
+* Enter your app's package name in the "Android package name" field.Ensure that the package name you enter is the one your app is using. This value is case-sensitive and cannot be changed after registration.
 (Optional) Enter other app information: App nickname and Debug signing certificate SHA-1.
 
-* Click Register app.
+* Click "Register app".
 
 Step 3: Add a Firebase configuration file
-1. Download and then add the Firebase Android configuration file (google-services.json) to your app:
-* Click Download google-services.json to obtain your Firebase Android config file.
+1. Download and add the Firebase Android configuration file ('google-services.json') to your app:
+* Click "Download google-services.json" to obtain your Firebase Android config file.
 * Move your config file into the module (app-level) root directory of your app.
 
 2. To make the values in your google-services.json config file accessible to Firebase SDKs, you need the [Google services Gradle plugin](https://developers.google.com/android/guides/google-services-plugin) (google-services).
+
+Add the Google Services Gradle Plugin
+
+To make the values in your google-services.json file accessible to Firebase SDKs, you need to add the Google services Gradle plugin.
+
 * In your root-level (project-level) Gradle file (project/build.gradle.kts or project/build.gradle), add the Google services plugin as a dependency:
 ```
 plugins {
@@ -153,7 +161,7 @@ dependencies {
 ```
 By using the [Firebase Android BoM](https://firebase.google.com/docs/android/learn-more#bom), your app will always use compatible versions of Firebase Android libraries.
 
-* After adding the dependencies for the products you want to use, sync your Android project with Gradle files.
+* After adding the dependencies for the products you want to use, sync your Android project with the Gradle files.
 
 ### Usage Guide
 This section walks you through the basic setup and usage of the fingerprint authentication feature. Detailed steps include initializing the library, setting up callbacks, and customizing the authentication flow.
