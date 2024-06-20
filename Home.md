@@ -33,7 +33,7 @@ In your build.gradle file, add:
 
 ```bash
 dependencies {
-      implementation 'com.github.legend295.FingerprintScannerSDK:scanner:1.0.7'
+      implementation 'com.github.legend295.FingerprintScannerSDK:scanner:1.0.10'
 }
 ```
 In your settings.gradle file, add:
