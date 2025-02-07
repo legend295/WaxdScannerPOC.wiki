@@ -71,6 +71,23 @@ To start the fingerprint scanning process, use the following code snippet. Add t
 
 * For fingerprint verification, set ```ScanningType.VERIFICATION```
 
+* Unique Id: It is the unique identity which is used as primary key to fetch data from Firebase.
+
+* Set Key: This property contains the key needed to both encrypt and decrypt fingerprint files. Therefore, files are encrypted using the same key prior to being uploaded to Firebase storage. Additionally, the files are decrypted using the same key.
+
+* Set Theme Options: ThemeOptions Class provides functionality to change the application theme color - 
+ThemeOptions().apply {
+        buttonColor = R.color.black
+        buttonTextColor = R.color.white
+        messageColor = R.color.black
+        titleTextColor = R.color.black
+        contentTextColor = R.color.black
+        buttonBackground = 'Custom button background'
+        popUpBackground = 'Custom Pop-up background'
+    }
+
+* Set Custom Data: This property holds extra user-related information. Data can be transmitted as a key-value pair in a JSON object.
+
 
 #### 3. Register the Launcher for Results
 
