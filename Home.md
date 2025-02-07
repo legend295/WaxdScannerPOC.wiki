@@ -1,10 +1,6 @@
 # WaxdScannerPOC: Official Fingerprint Scanning Integration Guide
 
-Welcome to the official wiki for WaxdScannerPOC, your go-to resource for integrating fingerprint scanning capabilities into your Android applications. This repository provides all the necessary resources, guides, and code snippets to implement biometric authentication, enhancing your app's security and user experience.
-
-### Synopsis
-
-WaxdScannerPOC is a comprehensive sample project that demonstrates how to integrate fingerprint scanning functionality into Android applications using the FingerprintScannerSDK. This project includes step-by-step guides, configuration instructions, and practical code examples to help developers seamlessly implement biometric authentication. By following the instructions in this repository, you can enhance the security and usability of your app, ensuring a smooth and secure experience for your users.
+Welcome to the official documentation for WaxdScannerPOC. This guide provides comprehensive instructions to integrate fingerprint scanning capabilities into your Android applications, leveraging the FingerprintScannerSDK for enhanced security and user experience.
 
 ### Table of Contents
 1. [Introduction](#introduction)
@@ -19,7 +15,7 @@ WaxdScannerPOC is a comprehensive sample project that demonstrates how to integr
 10. [Support](#support)
 
 ### Introduction
-FingerprintScannerSDK is a powerful and lightweight SDK designed for integrating fingerprint scanners into Android apps. With this SDK, developers can easily add fingerprint authentication to register users and authorize transactions. User details and fingerprints are uploaded and synced to the cloud, allowing offline registration and synchronization when internet access is available. If a user registers on one device and wants to make a transaction on another, the device retrieves the fingerprints from the cloud to complete the transaction. This technology provides a seamless, all-in-one solution for user registration and transactions across multiple devices. Please note this implementation works on specific hardware devices only.
+FingerprintScannerSDK is a robust and lightweight SDK designed to seamlessly integrate fingerprint scanning functionality into Android applications. It enables developers to implement biometric authentication for user registration and transaction authorization. The SDK supports cloud synchronization, allowing offline registration with automatic data sync when internet connectivity is available. This ensures that users can register on one device and authenticate transactions across multiple devices.
 
 # Waxd Scanner POC ![](https://jitpack.io/v/legend295/FingerprintScannerSDK.svg)
 
