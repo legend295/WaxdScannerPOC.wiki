@@ -135,11 +135,9 @@ Step 2: Register your app with Firebase
 
 * Go to the [Firebase console](https://console.firebase.google.com/?_gl=1*17ml1o9*_ga*Mjc0OTYyMzM3LjE2NzQ2MjQ4ODA.*_ga_CW55HF8NVT*MTcxODEwNjM4NC4xMzcuMS4xNzE4MTA3NDAxLjYwLjAuMA..)
 
-* In the center of the project overview page, click the Android icon or Add app to launch the setup workflow.
-Enter your app's package name in the Android package name field.
+* In the project overview page, locate the center section and click on the Android icon or select Add app to start the setup process. Then, enter your app's package name in the Android package name field.
 
-* Enter your app's package name in the "Android package name" field.Ensure that the package name you enter is the one your app is using. This value is case-sensitive and cannot be changed after registration.
-(Optional) Enter other app information: App nickname and Debug signing certificate SHA-1.
+* Enter your app's package name in the "Android package name" field, making sure it matches the exact package name used by your app. This value is case-sensitive and cannot be modified after registration. (Optional) You can also provide additional app details, such as the App nickname and Debug signing certificate SHA-1.
 
 * Click "Register app".
 
