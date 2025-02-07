@@ -53,8 +53,18 @@ To start the fingerprint scanning process, use the following code snippet. Add t
 
 
 ```
-FingerprintScanner.Builder(this).setBvnNumber('User's Bvn Number').setPhoneNumber('User's phone number')
-                    .setScanningType('Scanning Type').start(this, scanningLauncher)
+ FingerprintScanner.Builder(context)
+                        .setUniqueId('User's unique ID')
+                        .setPhoneNumber('User Phone number')
+                        .setScanningType('Scanning Type')
+                        .setKey('Encryption/Decryption key')
+                        .setThemeOptions('themeOptions')
+                        .setCustomData(JSONObject().apply {
+                           // your custom data
+                        })
+                        .newRelicToken('New Relic Token')
+                        .skipLocation(true/false)
+                        .start('your activity', 'result launcher')
 ```
 
 * For user registration, set ```ScanningType.REGISTRATION```
