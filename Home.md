@@ -24,6 +24,8 @@ FingerprintScannerSDK is a powerful and lightweight SDK designed for integrating
 ### Getting Started
 Before diving into the integration process, ensure your development environment is set up correctly. You'll need Android Studio and a minimum SDK version supported by the library.
 
+# Waxd Scanner POC ![](https://jitpack.io/v/legend295/FingerprintScannerSDK.svg)
+
 ### How to Integrate FingerprintScannerSDK into Your Project
 #### 1. Add Dependencies:
 
@@ -33,7 +35,7 @@ In your build.gradle file, add:
 
 ```bash
 dependencies {
-      implementation 'com.github.legend295.FingerprintScannerSDK:scanner:1.0.11'
+      implementation 'com.github.legend295.FingerprintScannerSDK:scanner:latestVersion'
 }
 ```
 In your settings.gradle file, add:
