@@ -90,6 +90,10 @@ ThemeOptions().apply {
 
 * Set Custom Data: This property holds extra user-related information. Data can be transmitted as a key-value pair in a JSON object.
 
+* New Relic Token: This property contains the token key which will help us to track any crash or logs in the running application. This token is provided by us.
+
+* Skip Location: The bool value of this property is either true or false. All location checks will be omitted and the flow will function without a location if the user sends true. Sending false will ask the user for permission to store their location, after which the location will be retrieved. The application will function properly in the event that the location is not received, but the Firebase database will not save the user's location.
+
 
 #### 3. Register the Launcher for Results
 
