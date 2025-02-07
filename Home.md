@@ -211,10 +211,10 @@ Find the snapshots showing the demonstration how the scanner works along with fi
 
 
 ### Contributing
-Contributions are what make the open-source community such a powerful place to learn, inspire, and create. Any contributions to improve AuthFingerLib are greatly appreciated. This section details how to contribute.
+Contributions are what make the open-source community such a powerful place to learn, inspire, and create. Any contributions to improve this SDK are greatly appreciated. This section details how to contribute.
 
 ### FAQ
-Answers to frequently asked questions regarding the integration and usage of FingerprintScannerSDK.
+Please reach out the development team for any questions regarding the integration and usage of FingerprintScannerSDK.
 
 ### Support
 Need help? This section provides information on how to seek support, including how to report issues or get in touch with the development team.
